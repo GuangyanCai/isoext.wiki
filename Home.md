@@ -52,4 +52,12 @@ Currently, we don't provide pre-built wheels for `isoext`.
 
 ## Getting Started
 
-[[Examples]] is a good place to start.
+[[Examples]] is a good place to start. By default, all tensors are pytorch cuda tensors of type *float32* or *int32*.
+
+## API References
+
+[[Grid Types]] - Learn about the different grid types supported
+
+[[Extraction Methods]] - Documentation for the Marching Cubes implementation
+
+[[Dual Contouring]] - Documentation for the Dual Contouring implementation
