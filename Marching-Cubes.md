@@ -18,3 +18,14 @@ Marching Cubes is a classic algorithm for extracting isosurfaces from volumetric
   - `vertices`: Tensor of shape (num_vertices, 3) containing vertex positions
   - `faces`: Tensor of shape (num_faces, 3) containing triangular faces as vertex indices
   - Returns `None` if no vertices or faces are generated
+
+# Marching Cubes Table Generator
+You can find the generator in `luts/gen_mc_lut.py`. Available methods are in `luts/mc_methods`. For example, to generate the table for `lorensen`, run:
+
+```bash
+cd luts
+python gen_mc_lut.py mc_methods/lorensen.json output
+```
+This will generate the luts and as well as the meshes of all the cases inside the `output/lorensen` folder.
+
+For the cube annotation, refer to the script documentation in `luts/gen_mc_lut.py`. The cases are indexed in binary format, where the ith bit indicates the ith vertex is below the isosurface if it is 1 and vice versa.
