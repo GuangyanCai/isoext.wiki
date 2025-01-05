@@ -1,5 +1,7 @@
 - [[Home]]
-- [[Grid Types]]
-- Extraction Methods
-  * [[Marching Cubes]]
-  * [[Dual Contouring]]
+- [[Examples]]
+- API References
+  - [[Grid Types]]
+  - Extraction Methods
+    - [[Marching Cubes]]
+    - [[Dual Contouring]]
