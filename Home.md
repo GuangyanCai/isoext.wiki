@@ -59,6 +59,6 @@ Currently, we don't provide pre-built wheels for `isoext`.
 
 [[Grid Types]] - Learn about the different grid types supported
 
-[[Extraction Methods]] - Documentation for the Marching Cubes implementation
+[[Marching Cubes]] - Documentation for the Marching Cubes implementation
 
 [[Dual Contouring]] - Documentation for the Dual Contouring implementation
